@@ -1,0 +1,435 @@
+{
+  "include": [
+    "Amazon",
+    "Google",
+    "JPMorgan Chase",
+    "Oracle",
+    "Texas Instruments",
+    "NVIDIA",
+    "Salesforce",
+    "Adobe",
+    "Walmart",
+    "PayPal",
+    "Mastercard",
+    "Stripe",
+    "Databricks",
+    "Rubrik",
+    "Coinbase",
+    "Cloudflare",
+    "Twilio",
+    "Okta",
+    "MongoDB",
+    "Airbnb",
+    "Instacart",
+    "Pinterest",
+    "Reddit",
+    "Discord",
+    "Figma",
+    "Anthropic",
+    "Robinhood",
+    "Datadog",
+    "Elastic",
+    "GitLab",
+    "Druva",
+    "Zscaler",
+    "Agoda",
+    "HighRadius",
+    "Tower Research Capital",
+    "Groww",
+    "InMobi",
+    "Razorpay",
+    "DoorDash",
+    "Harness",
+    "Glean",
+    "Arcesium",
+    "CRED",
+    "Meesho",
+    "Paytm",
+    "Palantir",
+    "Mindtickle",
+    "Fi Money",
+    "Notion",
+    "OpenAI",
+    "Plaid",
+    "Snowflake",
+    "Atlan",
+    "Swiggy",
+    "PhonePe",
+    "Freshworks",
+    "Grab"
+  ],
+  "additional": [
+    {
+      "name": "6sense",
+      "url": "https://job-boards.greenhouse.io/6sense"
+    },
+    {
+      "name": "Acceldata",
+      "url": "https://jobs.lever.co/acceldata"
+    },
+    {
+      "name": "Aviatrix",
+      "url": "https://job-boards.greenhouse.io/aviatrix"
+    },
+    {
+      "name": "Bazaarvoice",
+      "url": "https://jobs.lever.co/bazaarvoice"
+    },
+    {
+      "name": "BitGo",
+      "url": "https://job-boards.greenhouse.io/bitgo"
+    },
+    {
+      "name": "Bolna",
+      "url": "https://jobs.ashbyhq.com/bolna"
+    },
+    {
+      "name": "Bosch Group",
+      "url": "https://careers.smartrecruiters.com/BoschGroup"
+    },
+    {
+      "name": "Brillio",
+      "url": "https://jobs.lever.co/brillio-2"
+    },
+    {
+      "name": "Capco",
+      "url": "https://job-boards.greenhouse.io/capco"
+    },
+    {
+      "name": "Celonis",
+      "url": "https://job-boards.greenhouse.io/celonis"
+    },
+    {
+      "name": "Certa",
+      "url": "https://jobs.ashbyhq.com/Certa"
+    },
+    {
+      "name": "ChargePoint",
+      "url": "https://job-boards.greenhouse.io/chargepoint"
+    },
+    {
+      "name": "Ciroos",
+      "url": "https://jobs.ashbyhq.com/ciroos"
+    },
+    {
+      "name": "ClickHouse",
+      "url": "https://jobs.ashbyhq.com/clickhouse"
+    },
+    {
+      "name": "CodeRabbit",
+      "url": "https://jobs.ashbyhq.com/coderabbit"
+    },
+    {
+      "name": "Cognite",
+      "url": "https://job-boards.greenhouse.io/cognite"
+    },
+    {
+      "name": "Cohere Health",
+      "url": "https://job-boards.greenhouse.io/coherehealth"
+    },
+    {
+      "name": "Commvault",
+      "url": "https://job-boards.greenhouse.io/commvault"
+    },
+    {
+      "name": "Contentstack",
+      "url": "https://job-boards.greenhouse.io/contentstack"
+    },
+    {
+      "name": "Conviva",
+      "url": "https://job-boards.greenhouse.io/conviva"
+    },
+    {
+      "name": "Couchbase",
+      "url": "https://job-boards.greenhouse.io/couchbaseinc"
+    },
+    {
+      "name": "Coupa",
+      "url": "https://jobs.lever.co/coupa"
+    },
+    {
+      "name": "DeepIntent",
+      "url": "https://job-boards.greenhouse.io/deepintent"
+    },
+    {
+      "name": "Dun & Bradstreet",
+      "url": "https://jobs.lever.co/dnb"
+    },
+    {
+      "name": "dunnhumby",
+      "url": "https://job-boards.greenhouse.io/dunnhumby"
+    },
+    {
+      "name": "EarnIn",
+      "url": "https://job-boards.greenhouse.io/earnin"
+    },
+    {
+      "name": "Eltropy",
+      "url": "https://job-boards.greenhouse.io/eltropyinc"
+    },
+    {
+      "name": "Emergent Labs",
+      "url": "https://job-boards.greenhouse.io/emergentlabsinc"
+    },
+    {
+      "name": "Everbridge",
+      "url": "https://jobs.lever.co/everbridge"
+    },
+    {
+      "name": "Everpure (Pure Storage)",
+      "url": "https://job-boards.greenhouse.io/purestorage"
+    },
+    {
+      "name": "Experian",
+      "url": "https://careers.smartrecruiters.com/Experian"
+    },
+    {
+      "name": "Extreme Networks",
+      "url": "https://jobs.lever.co/extremenetworks"
+    },
+    {
+      "name": "FalconX",
+      "url": "https://job-boards.greenhouse.io/falconx"
+    },
+    {
+      "name": "Five9",
+      "url": "https://job-boards.greenhouse.io/five9"
+    },
+    {
+      "name": "Fivetran",
+      "url": "https://job-boards.greenhouse.io/fivetran"
+    },
+    {
+      "name": "GoDaddy",
+      "url": "https://job-boards.greenhouse.io/godaddy"
+    },
+    {
+      "name": "HackerRank",
+      "url": "https://job-boards.greenhouse.io/hackerrank"
+    },
+    {
+      "name": "Hevo Data",
+      "url": "https://jobs.lever.co/hevodata"
+    },
+    {
+      "name": "Instawork",
+      "url": "https://job-boards.greenhouse.io/instawork"
+    },
+    {
+      "name": "JFrog",
+      "url": "https://job-boards.greenhouse.io/jfrog"
+    },
+    {
+      "name": "Jumio",
+      "url": "https://job-boards.greenhouse.io/jumio"
+    },
+    {
+      "name": "JumpCloud",
+      "url": "https://jobs.lever.co/jumpcloud"
+    },
+    {
+      "name": "Level AI",
+      "url": "https://jobs.ashbyhq.com/level-ai"
+    },
+    {
+      "name": "LogicMonitor",
+      "url": "https://job-boards.greenhouse.io/logicmonitor"
+    },
+    {
+      "name": "Lookout",
+      "url": "https://job-boards.greenhouse.io/lookout"
+    },
+    {
+      "name": "Motive",
+      "url": "https://job-boards.greenhouse.io/gomotive"
+    },
+    {
+      "name": "Netskope",
+      "url": "https://job-boards.greenhouse.io/netskope"
+    },
+    {
+      "name": "Neuron7.ai",
+      "url": "https://jobs.lever.co/neuron7"
+    },
+    {
+      "name": "New Relic",
+      "url": "https://job-boards.greenhouse.io/newrelic"
+    },
+    {
+      "name": "Nexla",
+      "url": "https://job-boards.greenhouse.io/nexla"
+    },
+    {
+      "name": "NICE",
+      "url": "https://job-boards.greenhouse.io/nice"
+    },
+    {
+      "name": "Nielsen",
+      "url": "https://careers.smartrecruiters.com/TheNielsenCompany"
+    },
+    {
+      "name": "NielsenIQ",
+      "url": "https://careers.smartrecruiters.com/NielsenIQ"
+    },
+    {
+      "name": "OneTrust",
+      "url": "https://job-boards.greenhouse.io/onetrust"
+    },
+    {
+      "name": "Oscilar",
+      "url": "https://jobs.ashbyhq.com/oscilar"
+    },
+    {
+      "name": "Payoneer",
+      "url": "https://job-boards.greenhouse.io/payoneer"
+    },
+    {
+      "name": "Platform Science",
+      "url": "https://job-boards.greenhouse.io/platformscience"
+    },
+    {
+      "name": "Point72",
+      "url": "https://job-boards.greenhouse.io/point72"
+    },
+    {
+      "name": "Prodigal",
+      "url": "https://job-boards.greenhouse.io/prodigal"
+    },
+    {
+      "name": "PubMatic",
+      "url": "https://job-boards.greenhouse.io/pubmatic"
+    },
+    {
+      "name": "QAD",
+      "url": "https://careers.smartrecruiters.com/QADInc"
+    },
+    {
+      "name": "Resilinc",
+      "url": "https://job-boards.greenhouse.io/resilinc"
+    },
+    {
+      "name": "Roku",
+      "url": "https://job-boards.greenhouse.io/roku"
+    },
+    {
+      "name": "Sahaj Software",
+      "url": "https://job-boards.greenhouse.io/sahajsoftware"
+    },
+    {
+      "name": "Samsara",
+      "url": "https://job-boards.greenhouse.io/samsara"
+    },
+    {
+      "name": "Sarvam AI",
+      "url": "https://jobs.ashbyhq.com/sarvam"
+    },
+    {
+      "name": "Sauce Labs",
+      "url": "https://job-boards.greenhouse.io/saucelabs"
+    },
+    {
+      "name": "Sigmoid",
+      "url": "https://job-boards.greenhouse.io/sigmoid"
+    },
+    {
+      "name": "SigNoz",
+      "url": "https://jobs.ashbyhq.com/signoz"
+    },
+    {
+      "name": "SingleStore",
+      "url": "https://job-boards.greenhouse.io/singlestore"
+    },
+    {
+      "name": "Smartsheet",
+      "url": "https://job-boards.greenhouse.io/smartsheet"
+    },
+    {
+      "name": "SolarWinds",
+      "url": "https://job-boards.greenhouse.io/solarwinds"
+    },
+    {
+      "name": "Sonatus",
+      "url": "https://job-boards.greenhouse.io/sonatus"
+    },
+    {
+      "name": "Starburst",
+      "url": "https://job-boards.greenhouse.io/starburst"
+    },
+    {
+      "name": "Sumo Logic",
+      "url": "https://job-boards.greenhouse.io/sumologic"
+    },
+    {
+      "name": "SurveyMonkey",
+      "url": "https://jobs.ashbyhq.com/surveymonkey"
+    },
+    {
+      "name": "Tala",
+      "url": "https://jobs.lever.co/tala"
+    },
+    {
+      "name": "Toast",
+      "url": "https://job-boards.greenhouse.io/toast"
+    },
+    {
+      "name": "Together AI",
+      "url": "https://job-boards.greenhouse.io/togetherai"
+    },
+    {
+      "name": "Truveta",
+      "url": "https://job-boards.greenhouse.io/truveta"
+    },
+    {
+      "name": "Turing",
+      "url": "https://job-boards.greenhouse.io/turing"
+    },
+    {
+      "name": "Version 1",
+      "url": "https://careers.smartrecruiters.com/Version1"
+    },
+    {
+      "name": "Vonage",
+      "url": "https://job-boards.greenhouse.io/vonage"
+    },
+    {
+      "name": "Western Digital",
+      "url": "https://careers.smartrecruiters.com/WesternDigital"
+    },
+    {
+      "name": "Wise",
+      "url": "https://careers.smartrecruiters.com/Wise"
+    },
+    {
+      "name": "YugabyteDB",
+      "url": "https://job-boards.greenhouse.io/yugabyte"
+    },
+    {
+      "name": "Zapier",
+      "url": "https://jobs.ashbyhq.com/zapier"
+    },
+    {
+      "name": "Zenoti",
+      "url": "https://job-boards.greenhouse.io/zenoti"
+    },
+    {
+      "name": "Zeta",
+      "url": "https://jobs.lever.co/zeta"
+    },
+    {
+      "name": "Zeta Global",
+      "url": "https://job-boards.greenhouse.io/zetaglobal"
+    },
+    {
+      "name": "Zimperium",
+      "url": "https://jobs.lever.co/zimperium"
+    },
+    {
+      "name": "ZoomInfo",
+      "url": "https://job-boards.greenhouse.io/zoominfo"
+    },
+    {
+      "name": "Zuora",
+      "url": "https://job-boards.greenhouse.io/zuora"
+    }
+  ]
+}

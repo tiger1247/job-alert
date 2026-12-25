@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.DS_Store
+.job-alert*/
+preferences.json
+results.html
+matches.json
+state.json
+notified.json
+config.json
+*.tmp
+*.log
+log.txt
